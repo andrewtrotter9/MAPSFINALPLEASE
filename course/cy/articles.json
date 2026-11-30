@@ -1,0 +1,194 @@
+[
+  {
+    "_id": "6ad5f67c1567e3648f971fb4",
+    "_type": "article",
+    "title": "Teitl yr erthygl",
+    "displayTitle": "",
+    "body": "",
+    "_classes": "background-image13 no-element-backgrounds no-article-backgrounds remove-padding-top",
+    "_parentId": "6ad5f67c1567e3648f971faf",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fb2",
+    "_type": "article",
+    "title": "Teitl yr erthygl",
+    "displayTitle": "",
+    "body": "",
+    "_classes": "background-image13 no-element-backgrounds no-article-backgrounds ",
+    "_parentId": "6ad5f67c1567e3648f971faf",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fb6",
+    "_type": "article",
+    "title": "Teitl yr erthygl",
+    "displayTitle": "",
+    "body": "",
+    "_classes": "background-image13 no-element-backgrounds no-article-backgrounds remove-padding-bottom",
+    "_parentId": "6ad5f67c1567e3648f971faf",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fb8",
+    "_type": "article",
+    "title": "Teitl yr erthygl",
+    "displayTitle": "",
+    "body": "",
+    "_classes": "background-colour2 no-element-backgrounds no-article-backgrounds remove-padding-top remove-padding-bottom",
+    "_parentId": "6ad5f67c1567e3648f971faf",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fba",
+    "_type": "article",
+    "title": "Pa mor hyderus ydych chi i gefnogi cwsmeriaid gydag arian a lles meddyliol?",
+    "displayTitle": "Pa mor hyderus ydych chi i gefnogi cwsmeriaid gydag arian a lles meddyliol?",
+    "body": "",
+    "_classes": "background-colour10 no-element-backgrounds no-article-backgrounds custom-hg-layout black-mobile-body",
+    "_parentId": "6ad5f67c1567e3648f971faf",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fc0",
+    "_type": "article",
+    "title": "Teitl yr erthygl",
+    "displayTitle": "",
+    "body": "",
+    "_classes": "background-colour2 remove-padding-top remove-padding-bottom",
+    "_parentId": "6ad5f67c1567e3648f971faf",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fbe",
+    "_type": "article",
+    "title": "Gadewch i ni ddechrau",
+    "displayTitle": "",
+    "body": "",
+    "_classes": "background-image6 background-colour2 no-article-backgrounds article-centre",
+    "_parentId": "6ad5f67c1567e3648f971faf",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fbc",
+    "_type": "article",
+    "title": "Teitl yr erthygl",
+    "displayTitle": "",
+    "body": "",
+    "_classes": "background-image6",
+    "_parentId": "6ad5f67c1567e3648f971faf",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  }
+]

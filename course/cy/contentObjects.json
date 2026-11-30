@@ -1,0 +1,48 @@
+[
+  {
+    "_id": "6ad5f67c1567e3648f971faf",
+    "_type": "page",
+    "title": "Graddio eich hyder: Arian a lles meddyliol",
+    "displayTitle": "Graddio eich hyder: Arian a lles meddyliol",
+    "body": "",
+    "_classes": "background-image01",
+    "_parentId": "course",
+    "subtitle": "",
+    "pageBody": "",
+    "instruction": "",
+    "_htmlClasses": "",
+    "_graphic": {
+      "alt": "",
+      "src": ""
+    },
+    "linkText": "Gweld",
+    "duration": "",
+    "_lockedBy": [],
+    "_lockType": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_requireCompletionOf": -1,
+    "_ariaLevel": 0,
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_showPageCompletion": true,
+      "_isCompletionIndicatorEnabled": false,
+      "_excludeAssessments": false
+    },
+    "_resources": {
+      "_isEnabled": true,
+      "_resourcesItems": []
+    }
+  }
+]

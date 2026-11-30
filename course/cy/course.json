@@ -1,0 +1,310 @@
+{
+  "_id": "course",
+  "_type": "course",
+  "title": " Graddio eich hyder cyn cwrs: Pa mor hyderus ydych chi i gefnogi cwsmeriaid gydag arian a lles meddyliol? (CY)",
+  "displayTitle": "Graddio eich hyder: Arian a lles meddyliol (CY)",
+  "body": "",
+  "description": "",
+  "_menu": {
+    "_boxMenuCustom": {
+      "_menuInstructionText": "Click or tap on the blocks below to find out more"
+    }
+  },
+  "_latestTrackingId": 11,
+  "_language": "cy",
+  "_multilanguage": [],
+  "_start": {
+    "_isEnabled": true,
+    "_startIds": [
+      {
+        "_id": "6ad5f67c1567e3648f971faf",
+        "_skipIfComplete": false,
+        "_className": ""
+      }
+    ],
+    "_force": false,
+    "_isMenuDisabled": true
+  },
+  "_globals": {
+    "_accessibility": {
+      "_accessibilityToggleTextOn": "Troi hygyrchedd ymlaen?",
+      "_accessibilityToggleTextOff": "Troi hygyrchedd i ffwrdd?",
+      "skipNavigationText": "Osgoi llywio",
+      "_accessibilityInstructions": {
+        "touch": "Cyfarwyddiadau defnyddio. Defnyddiwch sweipio i’r chwith ar gyfer nesaf. Defnyddiwch sweipio i’r dde ar gyfer blaenorol. Defnyddiwch tapio ddwywaith i ddewis. Defnyddiwch sweipio i fyny gyda dau fys i fynd i frig y dudalen.",
+        "notouch": "Cyfarwyddiadau defnyddio. Defnyddiwch tab ar gyfer nesaf. Defnyddiwch ‘shift tab’ ar gyfer blaenorol. Defnyddiwch ‘enter’ i ddewis. Defnyddiwch ‘escape’ i fynd i frig y dudalen.",
+        "ipad": "Cyfarwyddiadau defnyddio ar gyfer sgriniau cyffwrdd. Defnyddiwch sweipio i’r chwith ar gyfer nesaf. Defnyddiwch sweipio i’r dde ar gyfer blaenorol. Defnyddiwch tapio ddwywaith i ddewis. Defnyddiwch sweipio i fyny gyda dau fys i fynd i frig y dudalen. Cyfarwyddiadau defnyddio ar gyfer mynediad bysellfwrdd. Defnyddiwch dde ar gyfer blaenorol. Defnyddiwch i fyny ac i lawr i ddewis."
+      },
+      "_ariaLabels": {
+        "navigation": "Bar llywio cwrs",
+        "skipNavigation": "Osgoi llywio",
+        "home": "Hafan",
+        "menuLoaded": "Dewislen wedi llwytho",
+        "menu": "Dewislen",
+        "menuItem": "Eitem dewislen",
+        "menuViewButton": "Dewiswch yma i fynd i mewn",
+        "page": "Tudalen",
+        "pageLoaded": "Tudalen wedi llwytho",
+        "previous": "Yn ôl",
+        "navigationBack": "Llywio’n ôl",
+        "navigationDrawer": "Gwybodaeth ychwanegol",
+        "closeResources": "Cau adnoddau",
+        "drawerBack": "Yn ôl i’r drâr",
+        "drawer": "Drâr ochr",
+        "closeDrawer": "Cau drâr",
+        "closePopup": "Cau popup",
+        "next": "Nesaf",
+        "done": "Wedi’i wneud",
+        "complete": "Wedi’i gwblhau",
+        "incomplete": "Heb ei gwblhau",
+        "correct": "Cywir",
+        "incorrect": "Anghywir",
+        "locked": "Wedi’i gloi",
+        "accessibilityToggleButton": "Trwy ddewis y botwm hwn gallwch osod a yw hygyrchedd yn cael ei droi ymlaen neu i ffwrdd",
+        "feedbackPopUp": "Popup wedi agor",
+        "visited": "Wedi ymweld",
+        "menuBack": "Yn ôl i’r ddewislen",
+        "menuIndicatorHeading": "Pennawd eitem dewislen ",
+        "exit": "Exit",
+        "logoHomeButtonAltText": "",
+        "answeredIncorrectly": "You answered incorrectly",
+        "answeredCorrectly": "You answered correctly",
+        "selectedAnswer": "selected",
+        "unselectedAnswer": "not selected",
+        "close": "Close",
+        "required": "Required",
+        "optional": "Optional",
+        "topOfContentObject": "{{type}} {{displayTitle}}",
+        "course": "Main menu"
+      },
+      "altFeedbackTitle": "Feedback"
+    },
+    "_extensions": {
+      "_drawer": {
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "{{ariaLabel}}"
+        },
+        "_navOrder": 100
+      },
+      "_languagePicker": {
+        "languageSelector": "Dewis iaith",
+        "_navOrder": "0",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Language selector"
+        },
+        "_showLabel": true,
+        "navigationBarLabel": "Dewis iaith y cwrs",
+        "_drawerPosition": "auto"
+      },
+      "_tutor": {
+        "hideFeedback": "Cuddio adborth"
+      },
+      "_resources": {
+        "ariaRegion": "",
+        "resources": "Adnoddau ychwanegol."
+      },
+      "_xapi": {
+        "confirm": "OK",
+        "lrsConnectionErrorTitle": "LRS not available",
+        "lrsConnectionErrorMessage": "We were unable to connect to your Learning Record Store (LRS). This means that your progress cannot be recorded."
+      },
+      "_pageLevelProgress": {
+        "pageLevelProgress": "Rhestr o adrannau tudalen a statws cwblhau. Dewiswch adrannau anghyflawn i neidio’n uniongyrchol i’r cynnwys.",
+        "pageLevelProgressIndicatorBar": "Cynnydd tudalen. {{percentageComplete}}%. Agor adrannau tudalen.",
+        "pageLevelProgressMenuBar": "Cwblhau’r dudalen {{percentageComplete}}%",
+        "optionalContent": "Cynnwys dewisol",
+        "_navOrder": "90",
+        "_navTooltip": {
+          "_isEnabled": true,
+          "text": "Cynnydd tudalen"
+        },
+        "_showLabel": true,
+        "navLabel": "Cynnydd tudalen",
+        "_drawerPosition": "auto"
+      },
+      "_dyslexiaHelper": {
+        "navigationBarLabel": "Agor opsiynau helpu dyslecsia"
+      },
+      "_openTextSummary": {
+        "printResponses": "Argraffu ymatebion",
+        "incompleteHeading": "Ymatebion anghyflawn",
+        "incompleteBody": "Mae gennych rai ymatebion i’w cwblhau o hyd. Ydych chi’n dal eisiau parhau?",
+        "yes": "Ydw",
+        "no": "Na"
+      },
+      "_navigation": {
+        "_skipButton": {
+          "_navOrder": -100
+        },
+        "_backButton": {
+          "_navOrder": 0
+        },
+        "_backNavTooltip": {
+          "_isEnabled": true,
+          "text": "{{ariaLabel}}"
+        },
+        "_spacers": [
+          {
+            "_navOrder": 0
+          }
+        ]
+      },
+      "_scriptInjector": {}
+    },
+    "_components": {
+      "_graphic": {
+        "ariaRegion": "",
+        "scrollAriaLabel": "Defnyddiwch y bar sgrolio i edrych dros y ddelwedd i’r chwith a’r dde. {{#if _graphic.alt}}{{_graphic.alt}}{{/if}}"
+      },
+      "_text": {
+        "ariaRegion": ""
+      },
+      "_confidenceSlider": {
+        "ariaRegion": "Atebwch y cwestiwn trwy ddewis gwerth o’r graddfa. Ar ôl i chi wneud hynny, dewiswch y botwm cyflwyno isod.",
+        "ariaUserAnswer": "Yn gynharach yn y cwrs, fe wnaethoch chi ddarparu {{{linkedValue}}} fel ateb i’r cwestiwn hwn.",
+        "labelStart": "Dechrau’r raddfa",
+        "labelEnd": "Diwedd y raddfa"
+      }
+    },
+    "_menu": {
+      "_boxMenuCustom": {
+        "ariaRegion": "Dewislen",
+        "durationLabel": "Hyd:",
+        "menuItem": "Eitem dewislen.",
+        "menuEnd": "Rydych chi wedi cyrraedd diwedd y ddewislen."
+      }
+    }
+  },
+  "_tooltips": {
+    "_isEnabled": true
+  },
+  "_buttons": {
+    "_submit": {
+      "buttonText": "Cyflwyno",
+      "ariaLabel": "Cyflwyno"
+    },
+    "_reset": {
+      "buttonText": "Ailosod",
+      "ariaLabel": "Ailosod"
+    },
+    "_showCorrectAnswer": {
+      "buttonText": "Dangos yr ateb cywir",
+      "ariaLabel": "Dangos yr ateb cywir"
+    },
+    "_hideCorrectAnswer": {
+      "buttonText": "Cuddio’r ateb cywir",
+      "ariaLabel": "Cuddio’r ateb cywir"
+    },
+    "_showFeedback": {
+      "buttonText": "Dangos adborth",
+      "ariaLabel": "Dangos adborth"
+    },
+    "remainingAttemptsText": "ymgais yn weddill",
+    "remainingAttemptText": "ymgais olaf",
+    "disabledAriaLabel": "Mae’r botwm hwn wedi’i analluogi ar hyn o bryd"
+  },
+  "_classes": "",
+  "_lockType": null,
+  "metadata": {
+    "parentCourseIds": [
+      "698c85e61decfc7baadf0394",
+      "69ca4f9d375c314e6a9c6764",
+      "6a43a240f98c3b24911679a6",
+      "6a4e4b99e0e8eface9b96182",
+      "6a6c7821775cc849ff16bd8f"
+    ]
+  },
+  "_tenantId": "53f3448081e18d917addc6df",
+  "_tutor": {
+    "_type": "notify",
+    "_classes": "",
+    "_hasNotifyBottomButton": false,
+    "_button": {
+      "text": "{{_globals._extensions._tutor.hideFeedback}}",
+      "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+    }
+  },
+  "_resources": {
+    "_isEnabled": true,
+    "_drawerOrder": 0,
+    "title": "Adnoddau",
+    "description": "Dewiswch yma i weld adnoddau ar gyfer y cwrs hwn",
+    "displayTitle": "",
+    "body": "",
+    "instruction": "",
+    "_enableFilters": true,
+    "_filterButtons": {
+      "all": "Popeth",
+      "document": "Dogfennau",
+      "media": "Cyfryngau",
+      "link": "Dolenni",
+      "custom1": "Math penodol 1",
+      "custom2": "Math penodol 2",
+      "custom3": "Math penodol 3",
+      "custom4": "Math penodol 4",
+      "custom5": "Math penodol 5",
+      "custom6": "Math penodol 6",
+      "custom7": "Math penodol 7",
+      "custom8": "Math penodol 8",
+      "custom9": "Math penodol 9",
+      "custom10": "Math penodol 10"
+    },
+    "_filterAria": {
+      "allAria": "Gweld yr holl adnoddau",
+      "documentAria": "Gweld adnoddau dogfen",
+      "mediaAria": "Gweld adnoddau cyfryngau",
+      "linkAria": "Gweld dolenni adnoddau",
+      "custom1Aria": "Gweld dolenni penodol math 1",
+      "custom2Aria": "Gweld dolenni penodol math 2",
+      "custom3Aria": "Gweld dolenni penodol math 3",
+      "custom4Aria": "Gweld dolenni penodol math 4",
+      "custom5Aria": "Gweld dolenni penodol math 5",
+      "custom6Aria": "Gweld dolenni penodol math 6",
+      "custom7Aria": "Gweld dolenni penodol math 7",
+      "custom8Aria": "Gweld dolenni penodol math 8",
+      "custom9Aria": "Gweld dolenni penodol math 9",
+      "custom10Aria": "Gweld dolenni penodol math 10"
+    },
+    "_resourcesItems": []
+  },
+  "_pageLevelProgress": {
+    "_isEnabled": true,
+    "title": "",
+    "_showPageCompletion": true,
+    "_isCompletionIndicatorEnabled": false,
+    "_isShownInNavigationBar": true,
+    "_showAtCourseLevel": false,
+    "_useCourseProgressInNavigationButton": false
+  },
+  "_dyslexiaHelper": {
+    "_isEnabled": true,
+    "titleText": "Troshaenau Lliw",
+    "instructionsText": "Cliciwch neu tapiwch ar baled lliw isod i alluogi/analluogi troshaenau lliw ar gyfer gwell darllenadwyedd"
+  },
+  "_scriptInjector": {
+    "_isEnabled": true,
+    "customScript": "const originalShowModal = HTMLDialogElement.prototype.showModal;\r\n\r\nHTMLDialogElement.prototype.showModal = function () {\r\n  originalShowModal.call(this);\r\n\r\n  if (this.classList.contains('notify__popup')) {\r\n    requestAnimationFrame(() => {\r\n      this.scrollTop = 0;\r\n    });\r\n  }\r\n};\r\n\r\n\r\n(function () {\r\n  var dyslexiaText = {\r\n    en: 'Open dyslexia helper options',\r\n    cy: 'Agor opsiynau cymorth dyslecsia'\r\n  };\r\n\r\n  function getDyslexiaText() {\r\n    var lang = (document.documentElement.lang || 'en').toLowerCase().slice(0, 2);\r\n    return dyslexiaText[lang] || dyslexiaText.en;\r\n  }\r\n\r\n  function addDyslexiaTooltip() {\r\n    var button = document.querySelector('.dyslexiahelper__btn');\r\n\r\n    if (!button || button.dataset.tooltipReady) return;\r\n\r\n    button.dataset.tooltipReady = 'true';\r\n\r\n    var tooltip = document.createElement('div');\r\n    tooltip.id = 'tooltip-dyslexiahelper';\r\n    tooltip.className = 'tooltip__body';\r\n    tooltip.textContent = getDyslexiaText();\r\n    tooltip.setAttribute('role', 'tooltip');\r\n\r\n    tooltip.style.cssText = `\r\n      position: fixed;\r\n      display: none;\r\n      overflow: visible;\r\n      width: max-content;\r\n      min-width: 3rem;\r\n      max-width: 20rem;\r\n      color: #fff;\r\n      font-size: .9rem;\r\n      line-height: 1.5;\r\n      padding: .5rem .75rem .55rem;\r\n      background-color: rgba(0,0,0,0.85);\r\n      border-radius: .35rem;\r\n      z-index: 999999;\r\n      pointer-events: none;\r\n      white-space: nowrap;\r\n      transform: translateX(-50%);\r\n    `;\r\n\r\n    var arrow = document.createElement('div');\r\n\r\n    arrow.style.cssText = `\r\n  position: absolute;\r\n  top: -6px;\r\n  left: 12px;\r\n  transform: none;\r\n  width: 0;\r\n  height: 0;\r\n  border-left: 6px solid transparent;\r\n  border-right: 6px solid transparent;\r\n  border-bottom: 6px solid rgba(0,0,0,0.85);\r\n  display: block;\r\n`;\r\n\r\n    tooltip.appendChild(arrow);\r\n    document.body.appendChild(tooltip);\r\n\r\n    button.setAttribute('aria-describedby', tooltip.id);\r\n\r\n    function showTooltip() {\r\n      var rect = button.getBoundingClientRect();\r\n\r\n      tooltip.style.left =\r\n        (rect.left + rect.width / 2 + 30) + 'px';\r\n\r\n      tooltip.style.top = (rect.bottom + 16) + 'px';\r\n      tooltip.style.display = 'block';\r\n    }\r\n\r\n    function hideTooltip() {\r\n      tooltip.style.display = 'none';\r\n    }\r\n\r\n    button.addEventListener('mouseenter', showTooltip);\r\n    button.addEventListener('mouseleave', hideTooltip);\r\n    button.addEventListener('focus', showTooltip);\r\n    button.addEventListener('blur', hideTooltip);\r\n  }\r\n\r\n  addDyslexiaTooltip();\r\n\r\n  new MutationObserver(addDyslexiaTooltip).observe(document.body, {\r\n    childList: true,\r\n    subtree: true\r\n  });\r\n})();\r\n\r\n(function () {\r\n  function addExitTooltip() {\r\n    var button = document.querySelector('.nav__exit-btn');\r\n\r\n    if (!button || button.dataset.tooltipReady) return;\r\n\r\n    button.dataset.tooltipReady = 'true';\r\n\r\n    var tooltip = document.createElement('div');\r\n    tooltip.id = 'tooltip-exit';\r\n    tooltip.className = 'tooltip__body';\r\n    tooltip.textContent = 'Exit';\r\n    tooltip.setAttribute('role', 'tooltip');\r\n\r\n    tooltip.style.cssText = `\r\n      position: fixed;\r\n      display: none;\r\n      overflow: visible;\r\n      width: max-content;\r\n      min-width: 3rem;\r\n      max-width: 20rem;\r\n      color: #fff;\r\n      font-size: .9rem;\r\n      line-height: 1.5;\r\n      padding: .5rem .75rem .55rem;\r\n      background-color: rgba(0,0,0,0.85);\r\n      border-radius: .35rem;\r\n      z-index: 999999;\r\n      pointer-events: none;\r\n      white-space: nowrap;\r\n      transform: translateX(-50%);\r\n    `;\r\n\r\n    var arrow = document.createElement('div');\r\n\r\n    arrow.style.cssText = `\r\n      position: absolute;\r\n      top: -6px;\r\n      left: 12px;\r\n      transform: none;\r\n      width: 0;\r\n      height: 0;\r\n      border-left: 6px solid transparent;\r\n      border-right: 6px solid transparent;\r\n      border-bottom: 6px solid rgba(0,0,0,0.85);\r\n      display: block;\r\n    `;\r\n\r\n    tooltip.appendChild(arrow);\r\n    document.body.appendChild(tooltip);\r\n\r\n    button.setAttribute('aria-describedby', tooltip.id);\r\n\r\n    function showTooltip() {\r\n      var rect = button.getBoundingClientRect();\r\n\r\n      tooltip.style.left =\r\n        (rect.left + rect.width / 2 + 20) + 'px';\r\n\r\n      tooltip.style.top = (rect.bottom + 16) + 'px';\r\n      tooltip.style.display = 'block';\r\n    }\r\n\r\n    function hideTooltip() {\r\n      tooltip.style.display = 'none';\r\n    }\r\n\r\n    button.addEventListener('mouseenter', showTooltip);\r\n    button.addEventListener('mouseleave', hideTooltip);\r\n    button.addEventListener('focus', showTooltip);\r\n    button.addEventListener('blur', hideTooltip);\r\n  }\r\n\r\n  addExitTooltip();\r\n\r\n  new MutationObserver(addExitTooltip).observe(document.body, {\r\n    childList: true,\r\n    subtree: true\r\n  });\r\n})();"
+  },
+  "_openTextSummary": {
+    "_isEnabled": false,
+    "_allowComponentPrint": false,
+    "_isDisplayBackgroundLogo": true,
+    "_font": "Helvetica",
+    "_filename": "Ymatebion Defnyddwyr"
+  },
+  "_pageFooterNavigation": {
+    "_isEnabled": true,
+    "_displayIcons": false,
+    "nextButtonText": "Nesaf",
+    "prevButtonText": "Blaenorol",
+    "homeButtonText": "Hafan",
+    "upButtonText": "I fyny",
+    "_displayOptions": "scrollToBottom",
+    "_hideHomeButton": false,
+    "_hideUpButton": false,
+    "_hidePrevButton": false,
+    "_hideNextButton": false
+  }
+}

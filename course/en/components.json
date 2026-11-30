@@ -1,0 +1,844 @@
+[
+  {
+    "_id": "6a6c7821775cc849ff16bdcb",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdae",
+    "title": "Blank",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    }
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bdcd",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdb0",
+    "title": "Blank",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    }
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bdcf",
+    "_type": "component",
+    "_component": "graphic",
+    "_layout": "left",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdac",
+    "title": "Graphic",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "_graphic": {
+      "alt": "Title: Rate your confidence, Money and mental wellbeing",
+      "longdescription": "",
+      "large": "course/en/assets/6abe2d4051fa912656d8588d.png",
+      "small": "course/en/assets/6abe2d4dc58b0bd6ef210827.png",
+      "attribution": "",
+      "_url": "",
+      "_target": "_blank"
+    },
+    "_isScrollable": false,
+    "_defaultScrollPercent": 0
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bdd1",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdb2",
+    "title": "Blank",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    }
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bdd7",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdb8",
+    "title": "Blank",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    }
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bddb",
+    "_type": "component",
+    "_component": "text",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdbc",
+    "title": "How confident are you in supporting customers with money and mental wellbeing?",
+    "displayTitle": "",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">Before we dive into the course, take a moment to reflect on how confident you currently feel about supporting customers when money worries may be affecting their mental wellbeing.</span></p><p><span style=\"color:hsl(0,0%,0%);\">This isn’t a test, and there are no right or wrong answers. It’s just an opportunity to identify the areas where you already feel confident and the areas where you may want to build your confidence as you progress through this digital learning experience.</span></p><p><span style=\"color:hsl(0,0%,0%);\">You’ll be asked the same questions again at the end of the course, so you can reflect on whether anything has changed.</span></p><p><span style=\"color:hsl(0,0%,0%);\">Answer honestly, based on your experience right now.</span></p><p><span style=\"color:hsl(0,0%,0%);\"><strong>Drag the sliders below to select your confidence levels (1 = Not at all confident, 5 = Very confident).</strong></span></p><p>&nbsp;</p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": ""
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bddd",
+    "_type": "component",
+    "_component": "confidenceSlider",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdbe",
+    "title": "Question 1",
+    "displayTitle": "Question 1",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">How confident do you feel about recognising how money worries can affect a customer’s wellbeing, behaviour and engagement with support?&nbsp;</span></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": false,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "",
+    "ariaScaleName": "confidence",
+    "labelStart": "",
+    "labelEnd": "",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": [
+        {
+          "_values": {
+            "_low": 1,
+            "_high": 1
+          },
+          "text": "<p>That’s understandable – the link between money and mental wellbeing can be complex. This course will help you build a clearer picture of how financial pressure can affect how customers think, feel, communicate and engage with support.</p>"
+        },
+        {
+          "_values": {
+            "_low": 2,
+            "_high": 2
+          },
+          "text": "<p>That makes sense – it is not always obvious when money worries are affecting someone’s wellbeing or behaviour. This course will help you recognise common patterns and consider what may be going on beneath the surface.</p>"
+        },
+        {
+          "_values": {
+            "_low": 3,
+            "_high": 3
+          },
+          "text": "<p>You’ve got a solid starting point. This course will help you strengthen your understanding of the two-way relationship between money and mental wellbeing, and how that relationship can affect customer engagement.</p>"
+        },
+        {
+          "_values": {
+            "_low": 4,
+            "_high": 4
+          },
+          "text": "<p>It sounds like you already have a good understanding of how money worries can affect customers. This course will help you deepen that understanding and apply it across different money guidance situations.</p>"
+        },
+        {
+          "_values": {
+            "_low": 5,
+            "_high": 5
+          },
+          "text": "<p>That’s great – you likely already recognise the wider impact financial pressure can have. This course can help you refresh your knowledge, sense-check your approach and strengthen consistency in practice.</p>"
+        }
+      ]
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bddf",
+    "_type": "component",
+    "_component": "confidenceSlider",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdc0",
+    "title": "Question 2",
+    "displayTitle": "Question 2",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">How confident do you feel about identifying signs that a customer may be experiencing financial stress or overwhelm?</span></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": false,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "",
+    "ariaScaleName": "confidence",
+    "labelStart": "",
+    "labelEnd": "",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": [
+        {
+          "_values": {
+            "_low": 1,
+            "_high": 1
+          },
+          "text": "<p>That’s okay – signs of financial stress are not always obvious. This course will help you recognise how overwhelm may show up through behaviour, communication, decision-making and engagement.</p>"
+        },
+        {
+          "_values": {
+            "_low": 2,
+            "_high": 2
+          },
+          "text": "<p>That’s understandable – customers may not always say directly that they feel stressed or overwhelmed. This course will help you notice possible signs and respond with curiosity rather than assumption.</p>"
+        },
+        {
+          "_values": {
+            "_low": 3,
+            "_high": 3
+          },
+          "text": "<p>You’re making progress. This course will help you build confidence in recognising behaviours that may reflect stress, anxiety, shame or overwhelm, rather than a lack of motivation.</p>"
+        },
+        {
+          "_values": {
+            "_low": 4,
+            "_high": 4
+          },
+          "text": "<p>It sounds like you already have a strong foundation. This course will help you apply that awareness consistently across different customer situations and communication channels.</p>"
+        },
+        {
+          "_values": {
+            "_low": 5,
+            "_high": 5
+          },
+          "text": "<p>That’s a great position to start from. This course can help you stay alert to less visible signs of distress and strengthen your confidence in interpreting behaviour sensitively.</p>"
+        }
+      ]
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bde1",
+    "_type": "component",
+    "_component": "confidenceSlider",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdc2",
+    "title": "Question 3",
+    "displayTitle": "Question 3",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">How confident do you feel about adapting your approach to support customers who feel anxious, overwhelmed or unsure where to start?</span></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": false,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "",
+    "ariaScaleName": "confidence",
+    "labelStart": "",
+    "labelEnd": "",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": [
+        {
+          "_values": {
+            "_low": 1,
+            "_high": 1
+          },
+          "text": "<p>That’s understandable – it can be hard to know how to help when a customer feels overwhelmed. This course will introduce practical approaches for slowing things down, using clear language and focusing on manageable next steps.</p>"
+        },
+        {
+          "_values": {
+            "_low": 2,
+            "_high": 2
+          },
+          "text": "<p>That makes sense – supporting customers through stress or uncertainty can feel challenging. This course will help you build confidence in adapting your communication and helping customers feel more in control.</p>"
+        },
+        {
+          "_values": {
+            "_low": 3,
+            "_high": 3
+          },
+          "text": "<p>You’ve got a good base. This course will help you strengthen your approach by using empathy, structure and clear next steps to reduce overwhelm and support engagement.</p>"
+        },
+        {
+          "_values": {
+            "_low": 4,
+            "_high": 4
+          },
+          "text": "<p>It sounds like you already support customers in a calm and practical way. This course will help you refine that approach and apply it to situations where mental wellbeing may be affecting engagement.</p>"
+        },
+        {
+          "_values": {
+            "_low": 5,
+            "_high": 5
+          },
+          "text": "<p>Great – you likely already use supportive approaches in your conversations. This course can help you refresh your practice and strengthen the consistency of how you support customers who feel overwhelmed.</p>"
+        }
+      ]
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bde3",
+    "_type": "component",
+    "_component": "confidenceSlider",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdc4",
+    "title": "Question 4",
+    "displayTitle": "Question 4",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">How confident do you feel about knowing when to signpost or escalate while maintaining appropriate professional boundaries?</span></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": false,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "",
+    "ariaScaleName": "confidence",
+    "labelStart": "",
+    "labelEnd": "",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": [
+        {
+          "_values": {
+            "_low": 1,
+            "_high": 1
+          },
+          "text": "<p>That’s understandable – it can feel difficult to know when support can continue within your role and when additional help, signposting or escalation may be needed. This course will help you recognise those boundaries and take appropriate next steps.</p>"
+        },
+        {
+          "_values": {
+            "_low": 2,
+            "_high": 2
+          },
+          "text": "<p>It can be hard to know what to prioritise, especially when a customer is distressed or overwhelmed. This course will help you think through when adapted money guidance may be enough, and when additional or specialist support may be needed.</p>"
+        },
+        {
+          "_values": {
+            "_low": 3,
+            "_high": 3
+          },
+          "text": "<p>You’ve got a solid base. This course will help you build confidence in making proportionate signposting and escalation decisions, while staying within the boundaries of your role.</p>"
+        },
+        {
+          "_values": {
+            "_low": 4,
+            "_high": 4
+          },
+          "text": "<p>It sounds like you already have a good sense of when additional support may be needed and where your role boundaries sit. This course will help you reinforce that judgement and stay aligned with your organisation’s policies and procedures.</p>"
+        },
+        {
+          "_values": {
+            "_low": 5,
+            "_high": 5
+          },
+          "text": "<p>Great – you likely have strong experience in recognising when to signpost or escalate while maintaining appropriate boundaries. This course can help you refresh your approach and strengthen consistency across different customer situations.</p>"
+        }
+      ]
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bde5",
+    "_type": "component",
+    "_component": "text",
+    "_layout": "full",
+    "_classes": "background-colour9 custom-width-b",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdc6",
+    "title": "How confident are you in supporting customers with money and mental wellbeing?",
+    "displayTitle": "",
+    "body": "<p style=\"border:2px solid black;font-size:24px;padding:20px;text-align:center;\">Thanks for answering these questions.&nbsp;<br><br>As you work through the course, you’ll build confidence in recognising how money worries can affect mental wellbeing, recognising signs of stress or overwhelm, adapting your approach and knowing when to signpost or escalate.&nbsp;<br><br>You’ll revisit the same confidence questions at the end of the course, so you can reflect on what’s changed for you.</p><p style=\"border:2px solid black;font-size:24px;padding:20px;text-align:center;\"><strong>When you’re ready, let’s get started and explore what you can do to help customers affected by illegal lending.&nbsp;</strong><br><br><strong>Close this window to exit.</strong></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": ""
+  },
+  {
+    "_id": "6a6c7821775cc849ff16bde7",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6a6c7821775cc849ff16bdc8",
+    "title": "Blank",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  }
+]

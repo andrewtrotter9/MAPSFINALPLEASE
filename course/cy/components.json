@@ -1,0 +1,844 @@
+[
+  {
+    "_id": "6ad5f67c1567e3648f971fdc",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fc5",
+    "title": "Gwag",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fde",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fc7",
+    "title": "Gwag",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fe0",
+    "_type": "component",
+    "_component": "graphic",
+    "_layout": "left",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fc3",
+    "title": "Graffeg",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "_graphic": {
+      "alt": "Teitl: Graddio eich hyder, Arian a lles meddyliol",
+      "longdescription": "",
+      "large": "course/cy/assets/6abe2d4051fa912656d8588d.png",
+      "small": "course/cy/assets/6abe2d4dc58b0bd6ef210827.png",
+      "attribution": "",
+      "_url": "",
+      "_target": "_blank"
+    },
+    "_isScrollable": false,
+    "_defaultScrollPercent": 0
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fe2",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fc9",
+    "title": "Gwag",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fe4",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fcb",
+    "title": "Gwag",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fe6",
+    "_type": "component",
+    "_component": "text",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fcd",
+    "title": "Pa mor hyderus ydych chi i gefnogi cwsmeriaid gydag arian a lles meddyliol?",
+    "displayTitle": "",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">Cyn i ni ddechrau’r cwrs, cymerwch eiliad i fyfyrio ar ba mor hyderus rydych yn teimlo ar hyn o bryd am gefnogi cwsmeriaid pan fydd pryderon ariannol yn effeithio ar eu lles meddyliol.</span></p><p><span style=\"color:hsl(0,0%,0%);\">Nid prawf yw hwn, ac nid oes atebion cywir neu anghywir. Dim ond cyfle i nodi’r meysydd lle rydych eisoes yn teimlo’n hyderus, a’r meysydd lle efallai yr hoffech chi eich hyder wrth i chi symud ymlaen trwy’r profiad dysgu digidol hwn.</span></p><p><span style=\"color:hsl(0,0%,0%);\">Gofynnir yr un cwestiynau i chi eto ar ddiwedd y cwrs, fel y gallwch fyfyrio a oes unrhyw beth wedi newid.</span></p><p><span style=\"color:hsl(0,0%,0%);\">Atebwch yn onest, yn seiliedig ar eich profiad ar hyn o bryd.</span></p><p><span style=\"color:hsl(0,0%,0%);\"><strong>Tynnwch y sleidwyr isod i ddewis eich lefelau hyder (1 = Ddim yn hyderus o gwbl, 5 = Hyderus iawn).</strong></span></p><p>&nbsp;</p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": ""
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fe8",
+    "_type": "component",
+    "_component": "confidenceSlider",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fcf",
+    "title": "Cwestiwn 1",
+    "displayTitle": "Cwestiwn 1",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">Pa mor hyderus ydych chi’n teimlo am gydnabod sut y gall pryderon am arian effeithio ar les, ymddygiad ac ymgysylltiad cwsmer â chymorth?&nbsp;</span></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": false,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "",
+    "ariaScaleName": "hyder",
+    "labelStart": "",
+    "labelEnd": "",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": [
+        {
+          "_values": {
+            "_low": 1,
+            "_high": 1
+          },
+          "text": "<p>Mae hynny’n ddealladwy – gall y cysylltiad rhwng arian a lles meddyliol fod yn gymhleth. Bydd y cwrs hwn yn eich helpu i adeiladu darlun cliriach o sut y gall pwysau ariannol effeithio ar sut mae cwsmeriaid yn meddwl, yn teimlo, yn cyfathrebu ac yn ymgysylltu â chymorth.</p>"
+        },
+        {
+          "_values": {
+            "_low": 2,
+            "_high": 2
+          },
+          "text": "<p>Mae hynny’n gwneud synnwyr – nid yw bob amser yn amlwg pan fydd pryderon am arian yn effeithio ar les neu ymddygiad rhywun. Bydd y cwrs hwn yn eich helpu i adnabod patrymau cyffredin ac ystyried beth allai fod yn digwydd o dan yr wyneb.</p>"
+        },
+        {
+          "_values": {
+            "_low": 3,
+            "_high": 3
+          },
+          "text": "<p>Mae gennych fan cychwyn cadarn. Bydd y cwrs hwn yn eich helpu i gryfhau eich dealltwriaeth o’r berthynas ddwyffordd rhwng arian a lles meddyliol, a sut y gall y berthynas honno effeithio ar ymgysylltu cwsmeriaid.</p>"
+        },
+        {
+          "_values": {
+            "_low": 4,
+            "_high": 4
+          },
+          "text": "<p>Mae’n swnio fel bod gennych eisoes ddealltwriaeth dda o sut y gall pryderon arian effeithio ar gwsmeriaid. Bydd y cwrs hwn yn eich helpu i ddyfnhau’r ddealltwriaeth honno a’i gymhwyso ar draws gwahanol sefyllfaoedd arweiniad arian.</p>"
+        },
+        {
+          "_values": {
+            "_low": 5,
+            "_high": 5
+          },
+          "text": "<p>Mae hynny’n wych – mae’n debyg eich bod eisoes yn cydnabod yr effaith ehangach y gall pwysau ariannol ei gael. Gall y cwrs hwn eich helpu i adnewyddu eich gwybodaeth, gwirio eich dull a chryfhau cysondeb yn ymarferol.</p>"
+        }
+      ]
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fea",
+    "_type": "component",
+    "_component": "confidenceSlider",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fd1",
+    "title": "Cwestiwn 2",
+    "displayTitle": "Cwestiwn 2",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">Pa mor hyderus ydych chi’n teimlo am nodi’r arwyddion y gallai cwsmer fod yn profi straen ariannol neu lethu?</span></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": false,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "",
+    "ariaScaleName": "hyder",
+    "labelStart": "",
+    "labelEnd": "",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": [
+        {
+          "_values": {
+            "_low": 1,
+            "_high": 1
+          },
+          "text": "<p>Mae hynny’n iawn – nid yw arwyddion o straen ariannol bob amser yn amlwg. Bydd y cwrs hwn yn eich helpu i gydnabod sut y gall llethu ymddangos drwy ymddygiad, cyfathrebu, gwneud penderfyniadau ac ymgysylltu.</p>"
+        },
+        {
+          "_values": {
+            "_low": 2,
+            "_high": 2
+          },
+          "text": "<p>Mae hynny’n ddealladwy – efallai na fydd cwsmeriaid bob amser yn dweud yn uniongyrchol eu bod yn teimlo dan straen neu wedi’u llethu. Bydd y cwrs hwn yn eich helpu i sylwi ar arwyddion posibl ac ymateb gyda chwilfrydedd yn hytrach na rhagdybiaeth.</p>"
+        },
+        {
+          "_values": {
+            "_low": 3,
+            "_high": 3
+          },
+          "text": "<p>Rydych yn gwneud cynnydd. Bydd y cwrs hwn yn eich helpu i fagu hyder wrth adnabod ymddygiadau a allai adlewyrchu straen, gorbryder, cywilydd neu lethu, yn hytrach na diffyg cymhelliant.</p>"
+        },
+        {
+          "_values": {
+            "_low": 4,
+            "_high": 4
+          },
+          "text": "<p>Mae’n swnio fel bod gennych sylfaen gref yn barod. Bydd y cwrs hwn yn eich helpu i gymhwyso’r ymwybyddiaeth honno’n gyson ar draws gwahanol sefyllfaoedd cwsmeriaid a sianeli cyfathrebu.</p>"
+        },
+        {
+          "_values": {
+            "_low": 5,
+            "_high": 5
+          },
+          "text": "<p>Mae hynny’n sefyllfa wych i ddechrau ohonni. Gall y cwrs hwn eich helpu i gadw’n ymwybodol o arwyddion llai gweladwy o drallod a chryfhau eich hyder wrth ddehongli ymddygiad yn sensitif.</p>"
+        }
+      ]
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fec",
+    "_type": "component",
+    "_component": "confidenceSlider",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fd3",
+    "title": "Cwestiwn 3",
+    "displayTitle": "Cwestiwn 3",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">Pa mor hyderus ydych chi’n teimlo am addasu eich dull i gefnogi cwsmeriaid sy’n teimlo’n bryderus, wedi’u llethu neu’n ansicr ble i ddechrau?</span></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": false,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "",
+    "ariaScaleName": "hyder",
+    "labelStart": "",
+    "labelEnd": "",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": [
+        {
+          "_values": {
+            "_low": 1,
+            "_high": 1
+          },
+          "text": "<p>Mae hynny’n ddealladwy – gall fod yn anodd gwybod sut i helpu pan fydd cwsmer yn teimlo wedi’i llethu. Bydd y cwrs hwn yn cyflwyno dulliau ymarferol ar gyfer arafu pethau, defnyddio iaith glir a chanolbwyntio ar y camau nesaf y gellir eu rheoli.</p>"
+        },
+        {
+          "_values": {
+            "_low": 2,
+            "_high": 2
+          },
+          "text": "<p>Mae hynny’n gwneud synnwyr – gall cefnogi cwsmeriaid trwy straen neu ansicrwydd deimlo’n heriol. Bydd y cwrs hwn yn eich helpu i fagu hyder wrth addasu eich cyfathrebu a helpu cwsmeriaid i deimlo mewn mwy o reolaeth.</p>"
+        },
+        {
+          "_values": {
+            "_low": 3,
+            "_high": 3
+          },
+          "text": "<p>Mae gennych sylfaen dda. Bydd y cwrs hwn yn eich helpu i gryfhau’ch dull trwy ddefnyddio empathi, strwythur a chamau nesaf clir i leihau llethu a chefnogi ymgysylltu.</p>"
+        },
+        {
+          "_values": {
+            "_low": 4,
+            "_high": 4
+          },
+          "text": "<p>Mae'n swnio fel eich bod eisoes yn cefnogi cwsmeriaid mewn ffordd dawel ac ymarferol. Bydd y cwrs hwn yn eich helpu i fireinio'r dull hwnnw a'i gymhwyso i sefyllfaoedd lle gall lles meddyliol fod yn effeithio ar ymgysylltu.</p>"
+        },
+        {
+          "_values": {
+            "_low": 5,
+            "_high": 5
+          },
+          "text": "<p>Gwych – mae'n debyg eich bod eisoes yn defnyddio dulliau cefnogol yn eich sgyrsiau. Gall y cwrs hwn eich helpu i adnewyddu eich ymarfer a chryfhau cysondeb o sut rydych yn cefnogi cwsmeriaid sy'n teimlo eu bod wedi'u llethu.</p>"
+        }
+      ]
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971fee",
+    "_type": "component",
+    "_component": "confidenceSlider",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fd5",
+    "title": "Cwestiwn 4",
+    "displayTitle": "Cwestiwn 4",
+    "body": "<p><span style=\"color:hsl(0,0%,0%);\">Pa mor hyderus ydych chi’n teimlo am wybod pryd i gyfeirio neu ddwysáu tra’n cynnal ffiniau proffesiynol priodol?</span></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": true,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": "",
+    "ariaQuestion": "",
+    "disabledBody": "",
+    "_attempts": 1,
+    "_shouldDisplayAttempts": false,
+    "_canShowFeedback": true,
+    "_canShowMarking": false,
+    "_questionWeight": 1,
+    "_recordInteraction": true,
+    "_shouldStoreResponses": false,
+    "_linkedToId": "",
+    "ariaScaleName": "hyder",
+    "labelStart": "",
+    "labelEnd": "",
+    "_scaleStart": 1,
+    "_scaleEnd": 5,
+    "_scaleStep": 1,
+    "_showNumber": true,
+    "_showScaleIndicator": true,
+    "_showScale": true,
+    "_feedback": {
+      "title": "",
+      "altTitle": "",
+      "feedbackSeparator": "",
+      "generic": "",
+      "_comparison": {
+        "lower": "",
+        "same": "",
+        "higher": ""
+      },
+      "_threshold": [
+        {
+          "_values": {
+            "_low": 1,
+            "_high": 1
+          },
+          "text": "<p>Mae hynny’n ddealladwy – gall deimlo'n anodd gwybod pryd y gall cefnogaeth barhau o fewn eich rôl a phryd y gallai fod angen help ychwanegol, cyfeirio neu ddwysáu. Bydd y cwrs hwn yn eich helpu i adnabod y ffiniau hynny a chymryd y camau nesaf priodol.</p>"
+        },
+        {
+          "_values": {
+            "_low": 2,
+            "_high": 2
+          },
+          "text": "<p>Gall fod yn anodd gwybod beth i'w flaenoriaethu, yn enwedig pan fydd cwsmer yn ofidus neu wedi’u llethu. Bydd y cwrs hwn yn eich helpu i feddwl pryd y gall arweiniad arian wedi'i addasu fod yn ddigon, a phryd y gallai fod angen cymorth ychwanegol neu arbenigol.</p>"
+        },
+        {
+          "_values": {
+            "_low": 3,
+            "_high": 3
+          },
+          "text": "<p>Mae gennych sylfaen gadarn. Bydd y cwrs hwn yn eich helpu i fagu hyder wrth wneud penderfyniadau cyfeirio ac atgyfeirio cymesur, tra'n aros o fewn ffiniau eich rôl.</p>"
+        },
+        {
+          "_values": {
+            "_low": 4,
+            "_high": 4
+          },
+          "text": "<p>Mae'n swnio fel bod gennych eisoes syniad da o bryd y gallai fod angen cymorth ychwanegol a ble mae ffiniau eich rôl yn gorwedd. Bydd y cwrs hwn yn eich helpu i atgyfnerthu'r farn honno a pharhau i gyd-fynd â pholisïau a gweithdrefnau eich sefydliad.</p>"
+        },
+        {
+          "_values": {
+            "_low": 5,
+            "_high": 5
+          },
+          "text": "<p>Gwych – mae'n debyg bod gennych brofiad cryf o adnabod pryd i gyfeirio neu ddwysáu tra'n cynnal ffiniau priodol. Gall y cwrs hwn eich helpu i adnewyddu eich dull a chryfhau cysondeb ar draws gwahanol sefyllfaoedd cwsmeriaid.</p>"
+        }
+      ]
+    },
+    "_buttons": {
+      "_submit": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_reset": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "_showFeedback": {
+        "buttonText": "",
+        "ariaLabel": ""
+      },
+      "remainingAttemptsText": "",
+      "remainingAttemptText": ""
+    }
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971ff0",
+    "_type": "component",
+    "_component": "text",
+    "_layout": "full",
+    "_classes": "background-colour9 custom-width-b",
+    "_isOptional": false,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fd7",
+    "title": "Pa mor hyderus ydych chi i gefnogi cwsmeriaid gydag arian a lles meddyliol?",
+    "displayTitle": "",
+    "body": "<p style=\"border:2px solid black;font-size:24px;padding:20px;text-align:center;\">Diolch am ateb y cwestiynau .&nbsp;<br><br>Wrth i chi weithio drwy’r cwrs, byddwch yn magu hyder i adnabod sut y gall pryderon arian effeithio ar les meddyliol, adnabod arwyddion o straen neu lethu, addasu eich dull a gwybod pryd i gyfeirio neu ddwysáu.&nbsp;<br><br>Byddwch yn ailymweld â’r un cwestiynau hyder ar ddiwedd y cwrs, fel y gallwch fyfyrio ar yr hyn sydd wedi newid i chi.</p><p style=\"border:2px solid black;font-size:24px;padding:20px;text-align:center;\"><strong>Pan fyddwch chi’n barod, gadewch i ni ddechrau ac archwilio’r hyn y gallwch ei wneud i helpu cwsmeriaid yr effeithir arnynt gan fenthyca anghyfreithlon.&nbsp;</strong><br><br><strong>Caewch y ffenestr hon i adael.</strong></p>",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    },
+    "instruction": ""
+  },
+  {
+    "_id": "6ad5f67c1567e3648f971ff2",
+    "_type": "component",
+    "_component": "blank",
+    "_layout": "full",
+    "_classes": "",
+    "_isOptional": true,
+    "_isAvailable": true,
+    "_isHidden": false,
+    "_isVisible": true,
+    "_isResetOnRevisit": "false",
+    "_ariaLevel": 0,
+    "_disableAccessibilityState": false,
+    "_parentId": "6ad5f67c1567e3648f971fd9",
+    "title": "Gwag",
+    "displayTitle": "",
+    "body": "",
+    "_onScreen": {
+      "_isEnabled": false,
+      "_classes": "",
+      "_percentInviewVertical": 50,
+      "_animationName": "",
+      "_animationDelay": "delay-0.5s",
+      "_animationRepetition": "repeat-1",
+      "_animationSpeed": "slow"
+    },
+    "_tutor": {
+      "_isInherited": true,
+      "_type": "notify",
+      "_classes": "",
+      "_hasNotifyBottomButton": false,
+      "_button": {
+        "text": "{{_globals._extensions._tutor.hideFeedback}}",
+        "ariaLabel": "{{_globals._extensions._tutor.hideFeedback}}"
+      }
+    },
+    "_pageLevelProgress": {
+      "_isEnabled": false,
+      "_isCompletionIndicatorEnabled": false
+    }
+  }
+]
